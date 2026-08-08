@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Sign In</title>
+    <link rel="stylesheet" href="css/return_orders.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <!-- Amazon Logo -->
+        <div class="logo-container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon Logo">
+        </div>
+
+        <!-- Login Card -->
+        <div class="card">
+            <h2>Sign in or create account</h2>
+            
+            <form id="loginForm">
+                <label for="email">Enter mobile number or email</label>
+                <div class="input-wrapper">
+                    <!-- The input has the light blue active state active by default in CSS to match your image -->
+                    <input type="text" id="email" class="email-input" autofocus>
+                    <!-- Key Icon placeholder -->
+                    <span class="key-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+                        </svg>
+                    </span>
+                </div>
+                
+                <button type="submit" class="continue-btn" id="continueBtn">Continue</button>
+            </form>
+
+            <p class="terms">
+                By continuing, you agree to Amazon's <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a>.
+            </p>
+            
+            <div class="help-section">
+                <a href="#" class="help-link">Need help?</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer section -->
+     <b><hr></b>
+    <footer>
+        <div class="footer-links">
+            <a href="#">Conditions of Use</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Help</a>
+        </div>
+        <p class="copyright">© 1996-2026, Amazon.com, Inc. or its affiliates</p>
+    </footer>
+
+    <script src="js/returns_orders.js"></script>
+</body>
+</html>

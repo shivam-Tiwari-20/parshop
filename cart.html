@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Cart Layout</title>
+    <style>
+        /* Base Page Styles */
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #EAEDED; /* Standard Amazon light gray background */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Main White Container */
+        .cart-container {
+            background-color: #FFFFFF;
+            width: 100%;
+            max-width: 1200px;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            box-sizing: border-box;
+            margin-bottom: 20px;
+        }
+
+        /* Illustration Section */
+        .cart-image {
+            margin-right: 20px;
+            width: 350px; 
+            height: 200px;
+            background-color: #f5f5f5; /* Placeholder background */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            border-radius: 4px;
+        }
+
+        .cart-image img {
+            max-width: 100%;
+            height: auto;
+            /* Add the actual image source to the HTML below and remove background-color above */
+        }
+
+        /* Details Section (Text & Buttons) */
+        .cart-details {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .cart-details h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            color: #0F1111;
+        }
+
+        .shop-deals-link {
+            color: #007185; /* Amazon standard blue */
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .shop-deals-link:hover {
+            text-decoration: underline;
+            color: #C45500;
+        }
+
+        /* Button Group Container */
+        .auth-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        /* General Button Styles */
+        .auth-buttons button {
+            padding: 8px 16px;
+            font-size: 14px;
+            border-radius: 20px; /* Gives the pill shape */
+            cursor: pointer;
+            font-family: inherit;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Yellow Sign In Button */
+        .btn-signin {
+            background-color: #FFD814;
+            border: 1px solid #FCD200;
+            color: #0F1111;
+        }
+
+        .btn-signin:hover {
+            background-color: #F7CA00;
+        }
+
+        /* White Sign Up Button */
+        .btn-signup {
+            background-color: #FFFFFF;
+            border: 1px solid #D5D9D9;
+            color: #0F1111;
+        }
+
+        .btn-signup:hover {
+            background-color: #F7FAFA;
+        }
+
+        /* Secondary Empty Bar below the main cart */
+        .empty-bar {
+            background-color: #FFFFFF;
+            width: 100%;
+            max-width: 1200px;
+            height: 60px; 
+            margin-bottom: 20px;
+        }
+
+        /* Footer Informational Text */
+        .footer-text {
+            width: 100%;
+            max-width: 1200px;
+            font-size: 13px;
+            color: #0F1111;
+            line-height: 1.5;
+        }
+
+        .footer-text p {
+            margin: 0 0 5px 0;
+        }
+
+        .footer-text a {
+            color: #007185;
+            text-decoration: none;
+        }
+
+        .footer-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Cart Block -->
+    <div class="cart-container">
+        <div class="cart-image">
+            <!-- Replace with the actual image source -->
+            <!-- <span>Illustration Placeholder</span> -->
+            <img src="images/cart_source.svg" alt="Empty Cart">
+        </div>
+        <div class="cart-details">
+            <h2>Your Amazon Cart is empty</h2>
+            <a href="#" class="shop-deals-link">Shop today's deals</a>
+            <div class="auth-buttons">
+                <button class="btn-signin">Sign in to your account</button>
+                <button class="btn-signup">Sign up now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Empty White Bar Block -->
+    <div class="empty-bar"></div>
+
+    <!-- Bottom Fine Print Text -->
+    <div class="footer-text">
+        <p>The price and availability of items at Amazon.com are subject to change. The Cart is a temporary place to store a list of your items and reflects each item's most recent price. <br>
+        <a href="#">Learn more</a></p>
+        <p>Do you have a gift card or promotional code? We'll ask you to enter your claim code when it's time to pay.</p>
+    </div>
+
+</body>
+</html>

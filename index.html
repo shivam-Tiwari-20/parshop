@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amazon Clone</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ===============================
+            HEADER START
+    =============================== -->
+
+    <header>
+
+        <!-- Navbar -->
+
+        <nav class="navbar">
+
+            <!-- Logo -->
+
+            <!-- ===============================
+        AMAZON LOGO
+================================ -->
+
+            <div class="nav-item nav-logo">
+
+                <a href="index.html">
+
+                    <img src="images/amazon_logo.png" alt="Amazon Logo">
+
+                </a>
+
+            </div>
+
+            <!-- ===============================
+        DELIVERY LOCATION
+================================ -->
+
+            <div class="nav-item nav-location">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div class="location-text">
+
+                    <a href="#">
+
+                        <span class="small-text">
+
+                            Deliver to
+
+                        </span>
+
+                        <span class="large-text">
+
+                            India
+
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ===============================
+        SEARCH BAR
+================================ -->
+
+            <form class="nav-search">
+
+                <!-- Category -->
+                <div class="select-wrapper">
+                    <select>
+
+                        <option selected>All</option>
+
+                        <option>Books</option>
+
+                        <option>Electronics</option>
+
+                        <option>Fashion</option>
+
+                        <option>Mobiles</option>
+
+                        <option>Computers</option>
+
+                        <option>Furniture</option>
+
+                        <option>Home & Kitchen</option>
+
+                        <option>Beauty</option>
+
+                        <option>Sports</option>
+
+                    </select>
+                </div>
+
+                <!-- Search -->
+
+                <input type="search" placeholder="Search Amazon.in">
+
+                <!-- Search Button -->
+
+                <button type="submit">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </form>
+
+            <!-- ===============================
+        LANGUAGE
+================================ -->
+
+            <div class="select-wrapper-lang">
+                <!-- The ID attribute allows JavaScript to detect changes -->
+                <select id="languageSelector" onchange="updateDisplay(this)">
+                    <!-- custom attributes data-short hold the clean flag + short text -->
+                    <option value="hi" data-short="🇮🇳 HI" selected>🇮🇳 India (Hindi, English - HI, EN)</option>
+                    <option value="en" data-short="🇺🇸 EN">🇺🇸 United States (English - EN)</option>
+                    <option value="en" data-short="🇬🇧 EN">🇬🇧 United Kingdom (English - EN)</option>
+                    <option value="zh" data-short="🇨🇳 ZH">🇨🇳 China (Mandarin Chinese - ZH)</option>
+                    <option value="es" data-short="🇪🇸 ES">🇪🇸 Spain (Spanish - ES)</option>
+                    <option value="fr" data-short="🇫🇷 FR">🇫🇷 France (French - FR)</option>
+                    <option value="de" data-short="🇩🇪 DE">🇩🇪 Germany (German - DE)</option>
+                    <option value="ja" data-short="🇯🇵 JA">🇯🇵 Japan (Japanese - JA)</option>
+                    <option value="ru" data-short="🇷🇺 RU">🇷🇺 Russia (Russian - RU)</option>
+                    <option value="ar" data-short="🇸🇦 AR">🇸🇦 Saudi Arabia (Arabic - AR)</option>
+                    <option value="pt" data-short="🇧🇷 PT">🇧🇷 Brazil (Portuguese - PT)</option>
+                    <option value="bn" data-short="🇧🇩 BN">🇧🇩 Bangladesh (Bengali - BN)</option>
+                    <option value="ur" data-short="🇵🇰 UR">🇵🇰 Pakistan (Urdu - UR)</option>
+                    <option value="id" data-short="🇮🇩 ID">🇮🇩 Indonesia (Indonesian - ID)</option>
+                    <option value="ko" data-short="🇰🇷 KO">🇰🇷 South Korea (Korean - KO)</option>
+                    <option value="it" data-short="🇮🇹 IT">🇮🇹 Italy (Italian - IT)</option>
+                    <option value="fr" data-short="🇨🇦 FR">🇨🇦 Canada (French - FR)</option>
+                    <option value="en" data-short="🇦🇺 EN">🇦🇺 Australia (English - EN)</option>
+                    <option value="tr" data-short="🇹🇷 TR">🇹🇷 Turkey (Turkish - TR)</option>
+                    <option value="vi" data-short="🇻🇳 VI">🇻🇳 Vietnam (Vietnamese - VI)</option>
+                    <option value="th" data-short="🇹🇭 TH">🇹🇭 Thailand (Thai - TH)</option>
+                </select>
+            </div>
+
+            <!-- ===============================
+        ACCOUNT
+================================ -->
+
+
+            <div class="nav-item nav-account">
+
+                <span class="small-text">
+
+                    Hello, Sign in
+
+                </span>
+
+                <span class="large-text">
+
+                    Account & Lists
+
+                    <i class="fa-solid fa-caret-down"></i>
+
+                </span>
+
+
+                <!-- Mega Menu -->
+
+                <div class="account-dropdown">
+
+                    <div class="dropdown-header">
+
+                        <a href="">
+
+                            <button>
+
+                                Sign In
+
+                            </button>
+                        </a>
+
+                        <p>
+
+                            New Customer?
+
+                            <a href="#">
+
+                                Start here.
+
+                            </a>
+
+                        </p>
+
+                    </div>
+
+                    <hr>
+
+                    <div class="dropdown-body">
+
+                        <!-- Left -->
+
+                        <div class="dropdown-column">
+
+                            <h3>Your Lists</h3>
+
+                            <a href="#">Create a List</a>
+
+                            <a href="#">Find a List or Registry</a>
+
+
+
+                        </div>
+
+                        <!-- Right -->
+
+                        <div class="dropdown-column">
+
+                            <h3>Your Account</h3>
+
+                            <a href="#"> Account</a>
+
+                            <a href="#">Orders</a>
+
+                            <a href="#">Recommendations</a>
+
+                            <a href="#">Browsing History</a>
+
+                            <a href="#">Your Shopping preference</a>
+
+                            <a href="#">Watchlist</a>
+                            <a href="">Video Purchase & Rentals</a>
+                            <a href="">Kindle Unlimited</a>
+                            <a href="">Content & Devices</a>
+                            <a href="">Subscribe & Save items</a>
+                            <a href="">Memberships & Subscriptions</a>
+                            <a href="">Music Library</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===============================
+        RETURNS
+================================ -->
+
+            <a href="Returns_Orders.html">
+                <div class="nav-item nav-returns">
+
+
+
+                    <span class="small-text">
+
+                        Returns
+
+                    </span>
+
+                    <span class="large-text">
+
+                        & Orders
+
+                    </span>
+
+                </div>
+            </a>
+
+            <!-- ===============================
+        CART
+================================ -->
+            <a href="cart.html">
+                <div class="nav-item nav-cart">
+
+                    <button class="cart-btn">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <span class="cart-count">
+
+                            0
+
+                        </span>
+
+                        <span>
+
+                            Cart
+
+                        </span>
+
+                    </button>
+
+                </div>
+            </a>
+
+        </nav>
+
+        <!-- Second Navbar -->
+
+        <nav class="sub-navbar">
+
+            <!-- ==========================================
+        SECOND NAVIGATION BAR
+=========================================== -->
+
+            <div class="sub-nav-left">
+
+                <button class="menu-btn">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                    <span>All</span>
+
+                </button>
+
+                <a href="#">Today's Deals</a>
+
+                <a href="#">Prime Video</a>
+
+                <a href="#">Gift Cards</a>
+
+                <a href="#">Sell</a>
+
+                <a href="#">Customer Service</a>
+
+
+                <a href="#">Registry</a>
+
+
+            </div>
+
+            <div class="sub-nav-right">
+
+                <!-- <a href="#">
+
+                    Amazon Great Freedom Festival
+
+                </a> -->
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ===============================
+            MAIN
+    =============================== -->
+
+    <main>
+
+        <!-- ==========================================
+                HERO SECTION
+=========================================== -->
+
+        <section class="hero">
+
+            <!-- Slides -->
+
+            <div class="hero-slider">
+
+                <div class="hero-slide active">
+
+                    <img src="images/hero1.jpg" alt="Hero Image">
+
+                </div>
+
+                <div class="hero-slide">
+
+                    <img src="images/hero2.jpg" alt="Hero Image">
+
+                </div>
+
+                <div class="hero-slide">
+
+                    <img src="images/hero3.jpg" alt="Hero Image">
+
+                </div>
+
+                <div class="hero-slide">
+
+                    <img src="images/hero4.jpg" alt="Hero Image">
+
+                </div>
+
+            </div>
+
+            <!-- Overlay -->
+
+            <div class="hero-overlay"></div>
+
+            <!-- Hero Message -->
+
+            <div class="hero-message">
+
+                <p>
+
+                    You are on amazon.com.
+
+                    You can also shop on Amazon India for millions of products.
+
+                    <a href="#">
+
+                        Click here to visit amazon.in
+
+                    </a>
+
+                </p>
+
+            </div>
+
+            <!-- Previous -->
+
+            <button class="hero-prev">
+
+                <i class="fa-solid fa-chevron-left"></i>
+
+            </button>
+
+            <!-- Next -->
+
+            <button class="hero-next">
+
+                <i class="fa-solid fa-chevron-right"></i>
+
+            </button>
+
+            <!-- Slider Dots -->
+
+            <div class="hero-dots">
+
+                <span class="dot active"></span>
+
+                <span class="dot"></span>
+
+                <span class="dot"></span>
+
+                <span class="dot"></span>
+
+            </div>
+
+        </section>
+
+        <!-- ==========================================
+            SHOPPING SECTION
+=========================================== -->
+
+        <section class="shopping-section">
+
+            <!-- Card 1 -->
+
+            <article class="shop-card">
+
+                <h2>Shop Fashion for less</h2>
+
+                <div class="shop-grid">
+
+                    <div class="shop-item">
+
+                        <img src="images/shop/jeans.jpg" alt="Cushion Covers">
+
+                        <p>Jeans under $50</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/shop/tops.jpg" alt="Figurines">
+
+                        <p>Tops under $25</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/shop/dresses.jpg" alt="Storage">
+
+                        <p>Dresses under $30</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/shop/shoes.jpg" alt="Lighting">
+
+                        <p>Shoes under $50</p>
+
+                    </div>
+
+                </div>
+
+                <a href="#">See all deals</a>
+
+            </article>
+
+            <!-- Card 2 -->
+
+            <article class="shop-card">
+
+                <h2>Get your game on</h2>
+
+                <div class="single-image">
+
+                    <img src="images/gaming/game.jpg" alt="game">
+
+                </div>
+
+                <a href="#">Shop gaming</a>
+
+            </article>
+
+            <!-- Card 3 -->
+
+            <article class="shop-card">
+
+                <h2>Must-have for every student</h2>
+
+                <div class="single-image"></div>
+
+                <img src="images/student/student_kit.jpg" alt="kit">
+
+                </div>
+
+
+                <a href="#">Shop Back to School</a>
+
+            </article>
+
+            <!-- Card 4 -->
+
+            <article class="shop-card">
+
+                <h2>Must-have school supplies</h2>
+
+                <div class="shop-grid">
+
+                    <div class="shop-item">
+
+                        <img src="images/school/backpacks.jpg" alt="Jeans">
+
+                        <p>Backpacks</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/school/Electronics.jpg" alt="Shoes">
+
+                        <p>Electronics</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/school/stationery.jpg" alt="T-Shirts">
+
+                        <p>Stationery</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/school/fashion.jpg" alt="Watches">
+
+                        <p>Fashion</p>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Shop Back to School</a>
+
+            </article>
+
+            <!-- Card 5 -->
+
+            <article class="shop-card">
+
+                <h2>New home arrivals under $50</h2>
+
+                <div class="shop-grid">
+
+                    <div class="shop-item">
+
+                        <img src="images/home_arrivals/kitchen&dining.jpg" alt="Jeans">
+
+                        <p>Backpacks</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/home_arrivals/home_improvement.jpg" alt="Shoes">
+
+                        <p>Electronics</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/home_arrivals/decor.jpg" alt="T-Shirts">
+
+                        <p>Stationery</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/home_arrivals/bedding.jpg" alt="Watches">
+
+                        <p>Fashion</p>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Shop the latest from Home</a>
+
+            </article>
+
+
+            <!-- Card 6 -->
+
+            <article class="shop-card">
+
+                <h2>Top categories in Kitchen appliances</h2>
+
+                <div class="shop-grid">
+
+                    <div class="shop-item">
+
+                        <img src="images/kitchen/cooker.jpg" alt="Jeans">
+
+                        <p>Backpacks</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/kitchen/coffee.jpg" alt="Shoes">
+
+                        <p>Electronics</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/kitchen/pots.jpg" alt="T-Shirts">
+
+                        <p>Stationery</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/kitchen/kettles.jpg" alt="Watches">
+
+                        <p>Fashion</p>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Explore all products in Kitchen</a>
+
+            </article>
+
+
+            <!-- Card 7 -->
+
+            <article class="shop-card">
+
+                <h2>Fashion trends you like</h2>
+
+                <div class="shop-grid">
+
+                    <div class="shop-item">
+
+                        <img src="images/fashion/dresses.jpg" alt="Jeans">
+
+                        <p>Dresses</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/fashion/knits.jpg" alt="Shoes">
+
+                        <p>Knits</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/fashion/jackets.jpg" alt="T-Shirts">
+
+                        <p>Jackets</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/fashion/jewelry.jpg" alt="Watches">
+
+                        <p>Jewelry</p>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Explore more</a>
+
+            </article>
+
+
+            <!-- Card 8 -->
+
+            <article class="shop-card">
+
+                <h2>Easy updates for elevated spaces</h2>
+
+                <div class="shop-grid">
+
+                    <div class="shop-item">
+
+                        <img src="images/room_space/baskets.jpg" alt="Jeans">
+
+                        <p>Baskets & hampers</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/room_space/hardware.jpg" alt="Shoes">
+
+                        <p>Hardware</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/room_space/furniture.jpg" alt="T-Shirts">
+
+                        <p>Accent furniture</p>
+
+                    </div>
+
+                    <div class="shop-item">
+
+                        <img src="images/room_space/wallpaper.jpg" alt="Watches">
+
+                        <p>Wallpaper & paint</p>
+
+                    </div>
+
+                </div>
+
+                <a href="#">Shop home products</a>
+
+            </article>
+
+            <!-- ---------last frame-------- -->
+
+            <article class="shop-card">
+
+                <h2>Save on pre-owned Amazon devices</h2>
+
+                <div class="single-image"></div>
+
+                <img src="images/last frame image/mic.jpg" alt="kit">
+
+                </div>
+
+
+                <a href="#">See all pre-owned devices</a>
+
+            </article>
+
+
+
+            <article class="shop-card">
+
+                <h2>Small space solutions</h2>
+
+                <div class="single-image"></div>
+
+                <img src="images/last frame image/furniture.jpg" alt="kit">
+
+                </div>
+
+
+                <a href="#">Shop small space furniture & decor</a>
+
+            </article>
+
+
+            <article class="shop-card">
+
+                <h2>Easy, elevated t-shirts</h2>
+
+                <div class="single-image"></div>
+
+                <img src="images/last frame image/t-shirts.jpg" alt="kit">
+
+                </div>
+
+
+                <a href="#">See the full edit from shopbop</a>
+
+            </article>
+
+
+            <article class="shop-card">
+
+                <h2>Live plants & planters</h2>
+
+                <div class="single-image"></div>
+
+                <img src="images/last frame image/plants.jpg" alt="kit">
+
+                </div>
+
+
+                <a href="#">Shop plants, plant care & pots</a>
+
+            </article>
+
+        </section>
+
+        <!-- ==========================================
+            TODAY'S DEALS
+=========================================== -->
+
+        <section class="deals-section">
+
+            <div class="section-header">
+
+                <h2>Up to 70% off on | Bestselling smartwatches</h2>
+
+                <a href="#">See all offers</a>
+
+            </div>
+
+            <div class="products-row">
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch1.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch2.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch3.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch4.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch5.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch6.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch7.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch8.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch9.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch10.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch11.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch12.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch13.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch14.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch15.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch16.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch17.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch18.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch19.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch20.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch21.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch22.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch23.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch24.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch26.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                 <article class="product-card">
+
+                    <img src="images/smartWatches/watch27.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch28.jpg" alt="Wireless Headphones">
+
+                </article>
+
+                <article class="product-card">
+
+                    <img src="images/smartWatches/watch29.jpg" alt="Wireless Headphones">
+
+                </article>
+
+            </div>
+
+        </section>
+
+        
+        <!-- ==========================================
+            SIGN IN SECTION
+=========================================== -->
+
+        <section class="signin-section">
+
+            <h2>See personalized recommendations</h2>
+
+            <button class="signin-btn">
+
+                Sign in
+
+            </button>
+
+            <p>
+
+                New customer?
+
+                <a href="#">
+
+                    Start here.
+
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+                FOOTER
+=========================================== -->
+
+    <footer>
+
+        <!-- Back To Top -->
+
+        <div class="back-to-top">
+
+            <a href="index.html">
+
+                Back to Top
+
+            </a>
+
+        </div>
+
+        <!-- Footer Links -->
+
+        <section class="footer-links">
+
+            <div class="footer-column">
+
+                <h3>Get to Know Us</h3>
+
+                <a href="#">Careers</a>
+
+                <a href="#">Blog</a>
+
+                <a href="#">About Amazon</a>
+
+                <a href="#">Investor Relations</a>
+
+                <a href="#">Amazon Devices</a>
+
+                <a href="#">Amazon Science</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Make Money with Us</h3>
+
+                <a href="#">Sell products on Amazon</a>
+
+                <a href="#">Sell on Amazon Business</a>
+
+                <a href="#">Sell apps on Amazon</a>
+
+                <a href="#">Bacome an Affiliate</a>
+
+                <a href="#">Advertise Your Products</a>
+
+                <a href="#">Self-Publish with Us</a>
+
+                <a href="#">Host an Amazon Hub</a>
+
+                <a href="#">
+
+                    <span>> See More MAke Money </span>
+                    <span>with US</span>
+                    
+                    
+
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Amazon Payment Products</h3>
+
+                <a href="#">Amazon Business Card</a>
+
+                <a href="#">Shop with Points</a>
+
+                <a href="#">Reload Your Balance</a>
+
+                <a href="#">Amazon Currency Converter</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Let Us Help You</h3>
+
+                <a href="#">Your Account</a>
+
+                <a href="#">Your Orders</a>
+
+                <a href="#">Shipping Rates & Polices</a>
+
+                <a href="#">Returns & Replacements</a>
+
+                <a href="#">Manage Your Content and Devices</a>
+
+                <a href="#">Help</a>
+
+
+            </div>
+
+        </section>
+
+        <!-- Footer Middle -->
+
+        <div class="footer-middle">
+
+            <img src="images/amazon_logo.png" alt="Amazon Logo">
+
+            
+            <button>
+                
+                <i class="fa-solid fa-globe"></i>
+                
+                English
+                
+            </button>
+
+            <button>
+
+                ₹ INR - Indian Rupee
+
+            </button>
+
+            <button>
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                India
+
+            </button>
+
+        </div>
+
+        <!-- Countries -->
+
+        <div class="countries">
+
+            <a href="#">Australia</a>
+            <a href="#">Brazil</a>
+            <a href="#">Canada</a>
+            <a href="#">China</a>
+            <a href="#">France</a>
+            <a href="#">Germany</a>
+            <a href="#">Italy</a>
+            <a href="#">Japan</a>
+            <a href="#">Mexico</a>
+            <a href="#">Singapore</a>
+            <a href="#">Spain</a>
+            <a href="#">United Kingdom</a>
+            <a href="#">United States</a>
+
+        </div>
+
+        <!-- Copyright -->
+
+        <div class="footer-bottom">
+
+            <p>
+
+                <a href="#">Conditions of Use</a>
+
+                |
+
+                <a href="#">Privacy Notice</a>
+
+                |
+
+                <a href="#">Interest-Based Ads</a>
+
+            </p>
+
+            <p>
+
+                © 1996-2026, Amazon Clone. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ==========================================
+            JAVASCRIPT
+=========================================== -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
