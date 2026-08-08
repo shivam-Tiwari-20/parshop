@@ -1,6 +1,6 @@
 /*==================================================
 
-            AMAZON CLONE 2026
+            Parshop 2026
                 SCRIPT.JS
                  PART - 1
 
@@ -16,7 +16,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    console.log("%cAmazon Clone Loaded Successfully",
+    console.log("%cParshop Loaded Successfully",
         "color:green;font-size:16px;font-weight:bold;");
 
     initializeApp();
@@ -851,7 +851,7 @@ function keyboardShortcuts() {
 
 /*==================================================
 
-        AMAZON CLONE
+            Parshop
             PART - 6
 
 ===================================================*/
@@ -1040,7 +1040,7 @@ window.addEventListener("load", () => {
 
 window.addEventListener("pageshow", () => {
 
-    console.log("Amazon Clone Ready");
+    console.log("Parshop Ready");
 
 });
 
