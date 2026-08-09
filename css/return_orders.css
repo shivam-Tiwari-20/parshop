@@ -55,7 +55,7 @@ label {
     margin-bottom: 16px;
 }
 
-.email-input {
+.username-input {
     width: 100%;
     padding: 8px 30px 8px 10px;
     border: 1px solid #007185; /* Active border color */
@@ -68,7 +68,7 @@ label {
     transition: all 0.1s ease-in-out;
 }
 
-.email-input:focus {
+.username-input:focus {
     border-color: #007185;
     box-shadow: 0 0 0 3px #c8f3fa;
 }

@@ -1070,3 +1070,105 @@ function updateDisplay(select) {
         selectedOption.text = shortText;
     }, 1);
 }
+
+document.addEventListener("DOMContentLoaded", () => {
+    const navItems = document.querySelectorAll(".sub-nav-left a, .sub-nav-left button");
+    const slider = document.querySelector(".slider-bar");
+    const navContainer = document.querySelector(".sub-nav-left");
+
+    // Function to calculate width and position
+    function moveSlider(element) {
+        // Get dimensions of the hovered item and the container
+        const itemRect = element.getBoundingClientRect();
+        const containerRect = navContainer.getBoundingClientRect();
+
+        // Calculate the exact left position (accounting for horizontal scrolling if any)
+        const leftPosition = itemRect.left - containerRect.left + navContainer.scrollLeft;
+
+        // Apply width and position to the slider
+        slider.style.width = `${element.offsetWidth}px`;
+        slider.style.left = `${leftPosition}px`;
+    }
+
+    // 1. Set the initial resting position on the active item
+    const activeItem = document.querySelector(".active-item") || navItems[0];
+    if (activeItem) {
+        // Small timeout ensures fonts are loaded before calculating width
+        setTimeout(() => moveSlider(activeItem), 100);
+    }
+
+    // 2. Move slider on hover
+    navItems.forEach(item => {
+        item.addEventListener("mouseenter", function (e) {
+            moveSlider(e.currentTarget);
+        });
+    });
+
+    // 3. Snap slider back to the active item when mouse leaves the navbar
+    navContainer.addEventListener("mouseleave", () => {
+        if (activeItem) {
+            moveSlider(activeItem);
+        }
+    });
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    
+    /* ==========================================
+       1. LANGUAGE DROPDOWN LOGIC
+    ========================================== */
+    const langSelector = document.getElementById("languageSelector");
+    
+    if (langSelector) {
+        // Loop through all options and permanently set their visible text to the short version
+        Array.from(langSelector.options).forEach(option => {
+            const shortText = option.getAttribute("data-short");
+            if (shortText) {
+                option.text = shortText; 
+            }
+        });
+    }
+
+    /* ==========================================
+       2. SUB-NAVIGATION SLIDER LOGIC
+    ========================================== */
+    const navItems = document.querySelectorAll(".sub-nav-left a, .sub-nav-left button");
+    const slider = document.querySelector(".slider-bar");
+    const navContainer = document.querySelector(".sub-nav-left");
+
+    // Only run this logic if the slider elements exist on the page
+    if (slider && navContainer && navItems.length > 0) {
+        
+        function moveSlider(element) {
+            const itemRect = element.getBoundingClientRect();
+            const containerRect = navContainer.getBoundingClientRect();
+            
+            // Calculate exact left position, accounting for any scrolling
+            const leftPosition = itemRect.left - containerRect.left + navContainer.scrollLeft;
+            
+            // Apply widths and offsets to animate
+            slider.style.width = `${element.offsetWidth}px`;
+            slider.style.left = `${leftPosition}px`;
+        }
+
+        // Set initial resting position 
+        const activeItem = document.querySelector(".sub-nav-left .active-item") || navItems[0];
+        if (activeItem) {
+            setTimeout(() => moveSlider(activeItem), 100); 
+        }
+
+        // Move slider on hover
+        navItems.forEach(item => {
+            item.addEventListener("mouseenter", function(e) {
+                moveSlider(e.currentTarget);
+            });
+        });
+
+        // Snap slider back to active item when mouse leaves the navbar
+        navContainer.addEventListener("mouseleave", () => {
+            if (activeItem) {
+                moveSlider(activeItem);
+            }
+        });
+    }
+});
